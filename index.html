@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="store.css">
+</head>
+<body>
+    <center>
+<div class="container">
+        <input type="text" placeholder="name" class="input" id="name">
+        <input type="number" placeholder="price" class="input" id="price">
+        <input type="number" placeholder="quantity" class="input" id="quantity">
+        <div>
+            <button onclick="add()">Add Phone</button>
+            <button onclick="edit()">Edit Phone</button>
+  </div>
+</center>
+<hr>
+<table border="2px" style="width: 100%;">
+    <thead>
+        <th >name</th>
+        <th >price</th>
+        <th >quantity</th>
+        <th>delet</th>
+
+    </thead>
+    <tbody id="tbody">
+
+    </tbody>
+</table>
+
+
+    <script src="store.js"></script>
+</body>
+</html>
